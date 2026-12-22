@@ -44,13 +44,15 @@ An in-depth evaluation of three open-source, self-hostable alternatives to Figma
 | **Dev Mode / Handoff** | Inspect (CSS, HTML, SVG) | Code tab (JSX, HTML, Vue, React, Tailwind) | Dev Mode (redlines, React, Vue, SwiftUI, Compose, Flutter) |
 | **Real-Time Collaboration** | WebSocket server (PostgreSQL + Valkey) | WebRTC P2P (Yjs) + Cloud server | `figcraft-server` WebSocket (in-memory + log) |
 | **Built-in Auth / SSO** | OIDC, LDAP, GitHub, GitLab, Google | `better-auth` (Passkeys, 2FA, Google/Apple/GitHub) | None (share-link tokens & join codes) |
-| **AI / MCP / Plugins** | MCP server + Plugin API | BYOK AI chat + MCP + Figma Plugin API (`eval`) | MCP server + CLI + WASM plugin SDK |
+| **AI / MCP / Plugins** | MCP server + **Full UI Plugin API** (iframe JS/React/Vue) | BYOK AI chat + MCP + headless `eval` scripts (**no UI plugin host**) | MCP server + CLI + **Rust/WASM plugin SDK** |
+| **Multi-Library Support** | **Yes** (Shared Libraries + `library:read/write` plugin API) | **Yes** (native `.fig` Workspace/Cloud libraries + Component Browser) | **Partial** (local/server `.figcraft` libraries; `.fig` unproven) |
 
 ---
 
 ## Documentation Structure
 
 - **[Licenses & Legal Comparison](./licenses.md)** — Detailed breakdown of MPL-2.0, MIT, and Apache-2.0 for internal self-hosting, custom SSO modifications, and distribution.
+- **[Plugin & 4-Library Design System Migration](./plugin-and-library-migration.md)** — Migrating a custom Figma design-system plugin and 4 component libraries (header, footer, sidebar, nav menu, etc.).
 - **[Penpot Deep Dive](./penpot.md)** — Architecture, Figma parity, auth/OIDC/LDAP, and deployment.
 - **[OpenPencil Deep Dive](./open-pencil.md)** — Architecture, `.fig` compatibility matrix, gaps, and Cloud stack.
 - **[FigCraft Deep Dive](./figcraft.md)** — Architecture, alpha limitations, `figcraft-server`, and parity status.
