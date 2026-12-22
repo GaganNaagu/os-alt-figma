@@ -55,6 +55,7 @@ An in-depth evaluation of three open-source, self-hostable alternatives to Figma
 - **[Licenses & Legal Comparison](./licenses.md)** — Detailed breakdown of MPL-2.0, MIT, and Apache-2.0 for internal self-hosting, custom SSO modifications, and distribution.
 - **[Plugin & 4-Library Design System Migration](./plugin-and-library-migration.md)** — Migrating a custom Figma design-system plugin and 4 component libraries (header, footer, sidebar, nav menu, etc.).
 - **[Penpot Deep Dive](./penpot.md)** — Architecture, Figma parity, auth/OIDC/LDAP, and deployment.
+- **[Penpot: Free Self-Hosted vs. Enterprise & Build-vs-Buy](./penpot-enterprise-vs-diy.md)** — Breakdown of free vs. \$25/seat Enterprise features, DIY effort estimates, and break-even math.
 - **[OpenPencil Deep Dive](./open-pencil.md)** — Architecture, `.fig` compatibility matrix, gaps, and Cloud stack.
 - **[FigCraft Deep Dive](./figcraft.md)** — Architecture, alpha limitations, `figcraft-server`, and parity status.
 - **[Self-Hosting & Enterprise SSO Guide](./self-hosting-and-sso.md)** — Deployment topology and how to wire company SSO in each option.
