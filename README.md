@@ -51,6 +51,7 @@ An in-depth evaluation of three open-source, self-hostable alternatives to Figma
 
 ## Documentation Structure
 
+- **[UI/UX Design Readiness & Practical Assessment](./ui-ux-readiness.md)** — Current status of each option, whether it can replace Figma for full UI/UX design, and required company tweaks.
 - **[Licenses & Legal Comparison](./licenses.md)** — Detailed breakdown of MPL-2.0, MIT, and Apache-2.0 for internal self-hosting, custom SSO modifications, and distribution.
 - **[Plugin & 4-Library Design System Migration](./plugin-and-library-migration.md)** — Migrating a custom Figma design-system plugin and 4 component libraries (header, footer, sidebar, nav menu, etc.).
 - **[Penpot Deep Dive](./penpot.md)** — Architecture, Figma parity, auth/OIDC/LDAP, and deployment.
